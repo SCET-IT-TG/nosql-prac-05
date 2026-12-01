@@ -1,0 +1,2 @@
+use shopDB;
+// TODO: Insert 10 order documents into db.orders and write an aggregate() using $match, $group, $sort, $project

@@ -1,0 +1,2 @@
+use techDB;
+// TODO: Insert 8 phone documents into db.phones and write an aggregate() using $unwind, $group, $avg

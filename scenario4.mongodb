@@ -1,0 +1,2 @@
+use uniDB;
+// TODO: Insert 8 student documents into db.students and write an aggregate() using $limit, $group, $max, $min

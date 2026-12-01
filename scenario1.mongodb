@@ -1,0 +1,2 @@
+use geoDB;
+// TODO: Insert 20 city documents into db.cities and write an aggregate() using $match, $group, $sort, $project
